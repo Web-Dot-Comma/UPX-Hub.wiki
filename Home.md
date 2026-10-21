@@ -16,6 +16,7 @@ A aplicação permite que os estudantes de cursos de engenharia divulguem suas s
 * Oferecer mecanismos eficientes de busca e filtragem para facilitar a navegação e a localização de conteúdos.
 
 ## **3. Escopo da aplicação**
+### **Funcionalidades previstas**
 | Código | Funcionalidade | Descrição |
 | :--- | :--- | :--- |
 | **RF01** | Cadastro de Projeto | Permitir o registro de projetos desenvolvidos na UPX. |
